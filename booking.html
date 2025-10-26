@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book — Test Booking</title>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand"><a href="/">Test Booking</a></div>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a class="btn" href="#booking-widget">Open Booking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container booking-page">
+    <h1 data-aos="fade-up">Book an Appointment</h1>
+    <p data-aos="fade-up" data-aos-delay="80">The booking is handled by SimplyBook.me. Replace the placeholder subdomain with your SimplyBook account.</p>
+
+    <section id="booking-widget" class="booking-widget" data-aos="fade-up" data-aos-delay="160">
+      <!-- SimplyBook embed: replace "yourcompany" with your actual SimplyBook subdomain -->
+
+      <!-- Option A: Embedded iframe (simple fallback) -->
+      <div class="iframe-wrap">
+        <iframe title="SimplyBook booking" src="https://yourcompany.simplybook.me/v2/booking" frameborder="0" style="width:100%;height:720px;" loading="lazy"></iframe>
+      </div>
+
+      <!-- Option B: Widget JS (recommended). Uncomment and replace "yourcompany" or "company" value with your account id/subdomain. -->
+      <!--
+      <div id="simplybook_widget"></div>
+      <script src="https://widget.simplybook.me/v2/widget/widget.js"></script>
+      <script>
+        // Example initialization — customize options according to SimplyBook documentation
+        var sbWidget = new SimplybookWidget({
+          url: 'yourcompany.simplybook.me', // <- replace with your subdomain
+          widget_type: 'iframe',
+          iframe: {
+            width: '100%',
+            height: '720'
+          }
+        });
+      </script>
+      -->
+
+    </section>
+
+    <section class="help" data-aos="fade-up" data-aos-delay="240">
+      <h2>Notes</h2>
+      <ul>
+        <li>Replace the iframe URL / widget URL with your actual SimplyBook subdomain (e.g. https://acme.simplybook.me).</li>
+        <li>If you want the site to prefill client info, consult SimplyBook API or widget documentation for supported query parameters and integration details.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© Test Booking — only for testing</div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.0/gsap.min.js"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

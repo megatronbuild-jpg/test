@@ -1,0 +1,28 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#6ee7b7;
+  --muted:#9aa6b2;
+  --white:#f7fbfc;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial; margin:0; color:var(--white); background:linear-gradient(180deg,#071020 0%, #081426 50%);} 
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.site-header{position:sticky;top:0;background:rgba(6,10,16,0.5);backdrop-filter:blur(6px);z-index:20;border-bottom:1px solid rgba(255,255,255,0.03)}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700}
+.nav a{color:var(--white);text-decoration:none;margin-left:18px}
+.btn{padding:8px 14px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#34d399);color:#04201a}
+.hero{padding:96px 0}
+.hero-inner{padding:80px 24px;text-align:left}
+.hero h1{font-size:40px;margin:0 0 12px}
+.hero p{color:var(--muted);margin:0 0 18px}
+.btn.cta{font-weight:700}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;padding:48px 0}
+.feature{background:rgba(255,255,255,0.02);padding:18px;border-radius:12px}
+.how{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:48px;border-radius:12px;margin-bottom:48px}
+.site-footer{padding:30px 0;text-align:center;color:var(--muted)}
+.booking-page{padding:48px 24px}
+.iframe-wrap{background:var(--card);padding:8px;border-radius:12px}
+@media (max-width:700px){.hero h1{font-size:28px}.nav a{margin-left:8px}}

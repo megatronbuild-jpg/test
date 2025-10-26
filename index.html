@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Test Booking - Home</title>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <!-- AOS for scroll animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">Test Booking</div>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="#features">Features</a>
+        <a class="btn primary" href="/booking.html">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1 data-aos="fade-up">Simple, modern booking powered by SimplyBook.me</h1>
+        <p data-aos="fade-up" data-aos-delay="120">Fast booking experience with motion and scroll animations. Click Book Now to schedule.</p>
+        <a class="btn cta" href="/booking.html" data-aos="zoom-in" data-aos-delay="240">Book Now</a>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <div class="feature" data-aos="fade-right">
+        <h3>Easy scheduling</h3>
+        <p>Embed SimplyBook.me — no backend work required.</p>
+      </div>
+      <div class="feature" data-aos="fade-up" data-aos-delay="120">
+        <h3>Smooth animations</h3>
+        <p>Subtle motion with AOS and GSAP for a modern feel.</p>
+      </div>
+      <div class="feature" data-aos="fade-left" data-aos-delay="240">
+        <h3>Responsive UI</h3>
+        <p>Works on desktop and mobile — Book Now accessible at top-right.</p>
+      </div>
+    </section>
+
+    <section class="how container" data-aos="fade-up">
+      <h2>How it works</h2>
+      <ol>
+        <li>Click Book Now (top-right) — you arrive at the booking page.</li>
+        <li>The booking page uses SimplyBook.me widget to manage appointments.</li>
+        <li>Clients confirm bookings through SimplyBook — you receive bookings in your SimplyBook dashboard.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© Test Booking — only for testing</div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.0/gsap.min.js"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
